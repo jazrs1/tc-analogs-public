@@ -1,0 +1,360 @@
+{
+ "per_year": {
+  "AL2017": {
+   "cases": 441,
+   "storms": 18,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 0.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 0.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "AL2018": {
+   "cases": 410,
+   "storms": 16,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 0.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 0.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "AL2019": {
+   "cases": 334,
+   "storms": 20,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 0.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 0.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "AL2020": {
+   "cases": 630,
+   "storms": 31,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "AL2021": {
+   "cases": 407,
+   "storms": 21,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "AL2022": {
+   "cases": 295,
+   "storms": 16,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "AL2023": {
+   "cases": 478,
+   "storms": 21,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 0.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "AL2024": {
+   "cases": 355,
+   "storms": 18,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 0.0,
+    "DSST": 100.0,
+    "NSST": 40.8,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 40.8,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "AL2025": {
+   "cases": 253,
+   "storms": 13,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 0.0,
+    "DSST": 100.0,
+    "NSST": 0.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 0.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2017": {
+   "cases": 363,
+   "storms": 20,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 0.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 0.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2018": {
+   "cases": 585,
+   "storms": 25,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 0.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 0.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2019": {
+   "cases": 334,
+   "storms": 20,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 0.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 0.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2020": {
+   "cases": 299,
+   "storms": 21,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2021": {
+   "cases": 324,
+   "storms": 19,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2022": {
+   "cases": 393,
+   "storms": 19,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 100.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2023": {
+   "cases": 368,
+   "storms": 20,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 0.0,
+    "DSST": 100.0,
+    "NSST": 100.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 100.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2024": {
+   "cases": 216,
+   "storms": 14,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 0.0,
+    "DSST": 100.0,
+    "NSST": 68.1,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 68.1,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  },
+  "EP2025": {
+   "cases": 342,
+   "storms": 18,
+   "pct_present": {
+    "VMAX": 100.0,
+    "SHDC": 100.0,
+    "SHRD": 100.0,
+    "RSST": 0.0,
+    "DSST": 100.0,
+    "NSST": 0.0,
+    "SSST": 100.0,
+    "COHC": 100.0,
+    "NOHC": 0.0,
+    "SOHC": 100.0,
+    "RHMD": 100.0,
+    "VMPI": 100.0
+   }
+  }
+ },
+ "per_split": {
+  "train_AL": {
+   "storms": 111,
+   "in_ships": 111,
+   "missing": []
+  },
+  "train_EP": {
+   "storms": 110,
+   "in_ships": 110,
+   "missing": []
+  },
+  "val_AL": {
+   "storms": 19,
+   "in_ships": 19,
+   "missing": []
+  },
+  "val_EP": {
+   "storms": 15,
+   "in_ships": 15,
+   "missing": []
+  },
+  "test_AL": {
+   "storms": 24,
+   "in_ships": 24,
+   "missing": []
+  },
+  "test_EP": {
+   "storms": 25,
+   "in_ships": 25,
+   "missing": []
+  }
+ }
+}

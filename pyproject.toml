@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tc_analogs"
+version = "0.1.0"
+description = "Analog retrieval vs. direct regression for satellite-based tropical cyclone intensity change"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{name = "John Azer"}]
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tc_analogs = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

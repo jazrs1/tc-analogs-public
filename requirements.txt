@@ -1,0 +1,27 @@
+# Pinned versions used for the study (Python 3.13), 2026-11-08.
+# CUDA 12.8 builds of torch/torchvision come from the PyTorch index.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==12.3.0
+global-land-mask==1.0.0
+# crop pipeline (imported from hurricane-intensity, installed separately; see README)
+boto3==1.43.73
+botocore==1.43.73
+s3transfer==0.19.2
+xarray==2026.7.0
+netCDF4==1.7.4
+pyproj==3.7.2
+requests==2.34.2
+tqdm==4.70.0
+pyyaml==6.0.3
+psutil==7.2.2
+pytest==9.1.1
+# SHIPS environment baselines
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0

@@ -1,0 +1,27 @@
+{
+ "goes17_dqf": {
+  "storms": 25,
+  "windows_with": 312,
+  "windows_without": 669
+ },
+ "status_t24": {
+  "train": {
+   "windows": 6089,
+   "not_ts_hu_t24": 681,
+   "eval": 2566,
+   "eval_not_ts_hu_t24": 335
+  },
+  "val": {
+   "windows": 1431,
+   "not_ts_hu_t24": 144,
+   "eval": 568,
+   "eval_not_ts_hu_t24": 74
+  }
+ },
+ "post_t_requirement": {
+  "train_built": 6089,
+  "train_input_frames_only": 6566,
+  "lost": 477,
+  "lost_share": 0.07264696923545538
+ }
+}

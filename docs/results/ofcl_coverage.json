@@ -1,0 +1,1073 @@
+{
+ "summary": {
+  "storms": 255,
+  "storms_with_file": 255,
+  "storms_with_any_ofcl": 255,
+  "storms_with_ofcl_12_24": 254,
+  "storms_without_ofcl_12_24": [
+   "EP182022"
+  ],
+  "per_season_windows": {
+   "2017": {
+    "eval_windows": 442,
+    "with_ofcl_12_24": 440
+   },
+   "2018": {
+    "eval_windows": 509,
+    "with_ofcl_12_24": 506
+   },
+   "2019": {
+    "eval_windows": 322,
+    "with_ofcl_12_24": 322
+   },
+   "2020": {
+    "eval_windows": 479,
+    "with_ofcl_12_24": 470
+   },
+   "2021": {
+    "eval_windows": 381,
+    "with_ofcl_12_24": 381
+   },
+   "2022": {
+    "eval_windows": 433,
+    "with_ofcl_12_24": 393
+   },
+   "2023": {
+    "eval_windows": 568,
+    "with_ofcl_12_24": 547
+   }
+  },
+  "by_basin": {
+   "AL": {
+    "storms": 130,
+    "with_ofcl_12_24": 130
+   },
+   "EP": {
+    "storms": 125,
+    "with_ofcl_12_24": 124
+   }
+  }
+ },
+ "per_storm": {
+  "AL012017": {
+   "ofcl_lines": 29,
+   "issue_times_with_12_and_24": 2
+  },
+  "AL012018": {
+   "ofcl_lines": 178,
+   "issue_times_with_12_and_24": 16
+  },
+  "AL012020": {
+   "ofcl_lines": 134,
+   "issue_times_with_12_and_24": 12
+  },
+  "AL012021": {
+   "ofcl_lines": 36,
+   "issue_times_with_12_and_24": 6
+  },
+  "AL012022": {
+   "ofcl_lines": 176,
+   "issue_times_with_12_and_24": 16
+  },
+  "AL022017": {
+   "ofcl_lines": 53,
+   "issue_times_with_12_and_24": 8
+  },
+  "AL022018": {
+   "ofcl_lines": 213,
+   "issue_times_with_12_and_24": 20
+  },
+  "AL022019": {
+   "ofcl_lines": 220,
+   "issue_times_with_12_and_24": 18
+  },
+  "AL022020": {
+   "ofcl_lines": 22,
+   "issue_times_with_12_and_24": 4
+  },
+  "AL022021": {
+   "ofcl_lines": 33,
+   "issue_times_with_12_and_24": 5
+  },
+  "AL022022": {
+   "ofcl_lines": 285,
+   "issue_times_with_12_and_24": 19
+  },
+  "AL022023": {
+   "ofcl_lines": 44,
+   "issue_times_with_12_and_24": 8
+  },
+  "AL032017": {
+   "ofcl_lines": 89,
+   "issue_times_with_12_and_24": 12
+  },
+  "AL032018": {
+   "ofcl_lines": 381,
+   "issue_times_with_12_and_24": 24
+  },
+  "AL032020": {
+   "ofcl_lines": 322,
+   "issue_times_with_12_and_24": 28
+  },
+  "AL032021": {
+   "ofcl_lines": 126,
+   "issue_times_with_12_and_24": 17
+  },
+  "AL032022": {
+   "ofcl_lines": 22,
+   "issue_times_with_12_and_24": 4
+  },
+  "AL032023": {
+   "ofcl_lines": 249,
+   "issue_times_with_12_and_24": 20
+  },
+  "AL042018": {
+   "ofcl_lines": 41,
+   "issue_times_with_12_and_24": 7
+  },
+  "AL042019": {
+   "ofcl_lines": 110,
+   "issue_times_with_12_and_24": 13
+  },
+  "AL042020": {
+   "ofcl_lines": 44,
+   "issue_times_with_12_and_24": 8
+  },
+  "AL042021": {
+   "ofcl_lines": 15,
+   "issue_times_with_12_and_24": 2
+  },
+  "AL042023": {
+   "ofcl_lines": 170,
+   "issue_times_with_12_and_24": 16
+  },
+  "AL052017": {
+   "ofcl_lines": 32,
+   "issue_times_with_12_and_24": 5
+  },
+  "AL052018": {
+   "ofcl_lines": 75,
+   "issue_times_with_12_and_24": 13
+  },
+  "AL052019": {
+   "ofcl_lines": 1411,
+   "issue_times_with_12_and_24": 63
+  },
+  "AL052020": {
+   "ofcl_lines": 60,
+   "issue_times_with_12_and_24": 10
+  },
+  "AL052021": {
+   "ofcl_lines": 566,
+   "issue_times_with_12_and_24": 37
+  },
+  "AL052022": {
+   "ofcl_lines": 725,
+   "issue_times_with_12_and_24": 30
+  },
+  "AL052023": {
+   "ofcl_lines": 450,
+   "issue_times_with_12_and_24": 40
+  },
+  "AL062017": {
+   "ofcl_lines": 61,
+   "issue_times_with_12_and_24": 8
+  },
+  "AL062018": {
+   "ofcl_lines": 1335,
+   "issue_times_with_12_and_24": 76
+  },
+  "AL062019": {
+   "ofcl_lines": 77,
+   "issue_times_with_12_and_24": 11
+  },
+  "AL062020": {
+   "ofcl_lines": 44,
+   "issue_times_with_12_and_24": 7
+  },
+  "AL062021": {
+   "ofcl_lines": 336,
+   "issue_times_with_12_and_24": 35
+  },
+  "AL062022": {
+   "ofcl_lines": 707,
+   "issue_times_with_12_and_24": 32
+  },
+  "AL062023": {
+   "ofcl_lines": 126,
+   "issue_times_with_12_and_24": 19
+  },
+  "AL072017": {
+   "ofcl_lines": 147,
+   "issue_times_with_12_and_24": 14
+  },
+  "AL072018": {
+   "ofcl_lines": 175,
+   "issue_times_with_12_and_24": 16
+  },
+  "AL072019": {
+   "ofcl_lines": 41,
+   "issue_times_with_12_and_24": 6
+  },
+  "AL072020": {
+   "ofcl_lines": 244,
+   "issue_times_with_12_and_24": 16
+  },
+  "AL072021": {
+   "ofcl_lines": 453,
+   "issue_times_with_12_and_24": 33
+  },
+  "AL072022": {
+   "ofcl_lines": 942,
+   "issue_times_with_12_and_24": 42
+  },
+  "AL072023": {
+   "ofcl_lines": 48,
+   "issue_times_with_12_and_24": 5
+  },
+  "AL082017": {
+   "ofcl_lines": 305,
+   "issue_times_with_12_and_24": 20
+  },
+  "AL082018": {
+   "ofcl_lines": 667,
+   "issue_times_with_12_and_24": 37
+  },
+  "AL082019": {
+   "ofcl_lines": 371,
+   "issue_times_with_12_and_24": 28
+  },
+  "AL082020": {
+   "ofcl_lines": 153,
+   "issue_times_with_12_and_24": 16
+  },
+  "AL082021": {
+   "ofcl_lines": 512,
+   "issue_times_with_12_and_24": 32
+  },
+  "AL082022": {
+   "ofcl_lines": 288,
+   "issue_times_with_12_and_24": 23
+  },
+  "AL082023": {
+   "ofcl_lines": 1107,
+   "issue_times_with_12_and_24": 49
+  },
+  "AL092017": {
+   "ofcl_lines": 474,
+   "issue_times_with_12_and_24": 41
+  },
+  "AL092018": {
+   "ofcl_lines": 438,
+   "issue_times_with_12_and_24": 30
+  },
+  "AL092019": {
+   "ofcl_lines": 623,
+   "issue_times_with_12_and_24": 30
+  },
+  "AL092020": {
+   "ofcl_lines": 530,
+   "issue_times_with_12_and_24": 32
+  },
+  "AL092021": {
+   "ofcl_lines": 383,
+   "issue_times_with_12_and_24": 27
+  },
+  "AL092022": {
+   "ofcl_lines": 596,
+   "issue_times_with_12_and_24": 32
+  },
+  "AL092023": {
+   "ofcl_lines": 38,
+   "issue_times_with_12_and_24": 7
+  },
+  "AL102018": {
+   "ofcl_lines": 187,
+   "issue_times_with_12_and_24": 26
+  },
+  "AL102019": {
+   "ofcl_lines": 623,
+   "issue_times_with_12_and_24": 34
+  },
+  "AL102021": {
+   "ofcl_lines": 183,
+   "issue_times_with_12_and_24": 18
+  },
+  "AL102022": {
+   "ofcl_lines": 61,
+   "issue_times_with_12_and_24": 8
+  },
+  "AL102023": {
+   "ofcl_lines": 543,
+   "issue_times_with_12_and_24": 29
+  },
+  "AL112017": {
+   "ofcl_lines": 1014,
+   "issue_times_with_12_and_24": 51
+  },
+  "AL112019": {
+   "ofcl_lines": 19,
+   "issue_times_with_12_and_24": 3
+  },
+  "AL112020": {
+   "ofcl_lines": 227,
+   "issue_times_with_12_and_24": 20
+  },
+  "AL112021": {
+   "ofcl_lines": 50,
+   "issue_times_with_12_and_24": 5
+  },
+  "AL112023": {
+   "ofcl_lines": 74,
+   "issue_times_with_12_and_24": 11
+  },
+  "AL122017": {
+   "ofcl_lines": 1324,
+   "issue_times_with_12_and_24": 70
+  },
+  "AL122018": {
+   "ofcl_lines": 167,
+   "issue_times_with_12_and_24": 18
+  },
+  "AL122019": {
+   "ofcl_lines": 264,
+   "issue_times_with_12_and_24": 22
+  },
+  "AL122020": {
+   "ofcl_lines": 50,
+   "issue_times_with_12_and_24": 7
+  },
+  "AL122021": {
+   "ofcl_lines": 1025,
+   "issue_times_with_12_and_24": 42
+  },
+  "AL122023": {
+   "ofcl_lines": 116,
+   "issue_times_with_12_and_24": 14
+  },
+  "AL132017": {
+   "ofcl_lines": 193,
+   "issue_times_with_12_and_24": 14
+  },
+  "AL132018": {
+   "ofcl_lines": 1205,
+   "issue_times_with_12_and_24": 69
+  },
+  "AL132019": {
+   "ofcl_lines": 929,
+   "issue_times_with_12_and_24": 39
+  },
+  "AL132020": {
+   "ofcl_lines": 605,
+   "issue_times_with_12_and_24": 38
+  },
+  "AL132021": {
+   "ofcl_lines": 36,
+   "issue_times_with_12_and_24": 6
+  },
+  "AL132022": {
+   "ofcl_lines": 157,
+   "issue_times_with_12_and_24": 13
+  },
+  "AL132023": {
+   "ofcl_lines": 1143,
+   "issue_times_with_12_and_24": 49
+  },
+  "AL142017": {
+   "ofcl_lines": 651,
+   "issue_times_with_12_and_24": 44
+  },
+  "AL142018": {
+   "ofcl_lines": 386,
+   "issue_times_with_12_and_24": 23
+  },
+  "AL142019": {
+   "ofcl_lines": 94,
+   "issue_times_with_12_and_24": 13
+  },
+  "AL142020": {
+   "ofcl_lines": 266,
+   "issue_times_with_12_and_24": 19
+  },
+  "AL142021": {
+   "ofcl_lines": 167,
+   "issue_times_with_12_and_24": 20
+  },
+  "AL142022": {
+   "ofcl_lines": 105,
+   "issue_times_with_12_and_24": 14
+  },
+  "AL142023": {
+   "ofcl_lines": 820,
+   "issue_times_with_12_and_24": 41
+  },
+  "AL152017": {
+   "ofcl_lines": 1062,
+   "issue_times_with_12_and_24": 58
+  },
+  "AL152018": {
+   "ofcl_lines": 112,
+   "issue_times_with_12_and_24": 15
+  },
+  "AL152020": {
+   "ofcl_lines": 143,
+   "issue_times_with_12_and_24": 21
+  },
+  "AL152021": {
+   "ofcl_lines": 80,
+   "issue_times_with_12_and_24": 5
+  },
+  "AL152022": {
+   "ofcl_lines": 255,
+   "issue_times_with_12_and_24": 23
+  },
+  "AL152023": {
+   "ofcl_lines": 601,
+   "issue_times_with_12_and_24": 28
+  },
+  "AL162017": {
+   "ofcl_lines": 201,
+   "issue_times_with_12_and_24": 17
+  },
+  "AL162018": {
+   "ofcl_lines": 409,
+   "issue_times_with_12_and_24": 20
+  },
+  "AL162019": {
+   "ofcl_lines": 96,
+   "issue_times_with_12_and_24": 10
+  },
+  "AL162020": {
+   "ofcl_lines": 97,
+   "issue_times_with_12_and_24": 10
+  },
+  "AL162021": {
+   "ofcl_lines": 180,
+   "issue_times_with_12_and_24": 17
+  },
+  "AL162022": {
+   "ofcl_lines": 206,
+   "issue_times_with_12_and_24": 10
+  },
+  "AL162023": {
+   "ofcl_lines": 99,
+   "issue_times_with_12_and_24": 12
+  },
+  "AL172017": {
+   "ofcl_lines": 495,
+   "issue_times_with_12_and_24": 28
+  },
+  "AL172019": {
+   "ofcl_lines": 17,
+   "issue_times_with_12_and_24": 3
+  },
+  "AL172020": {
+   "ofcl_lines": 851,
+   "issue_times_with_12_and_24": 44
+  },
+  "AL172021": {
+   "ofcl_lines": 173,
+   "issue_times_with_12_and_24": 17
+  },
+  "AL172022": {
+   "ofcl_lines": 198,
+   "issue_times_with_12_and_24": 17
+  },
+  "AL172023": {
+   "ofcl_lines": 738,
+   "issue_times_with_12_and_24": 53
+  },
+  "AL182017": {
+   "ofcl_lines": 58,
+   "issue_times_with_12_and_24": 7
+  },
+  "AL182019": {
+   "ofcl_lines": 98,
+   "issue_times_with_12_and_24": 12
+  },
+  "AL182020": {
+   "ofcl_lines": 400,
+   "issue_times_with_12_and_24": 30
+  },
+  "AL182021": {
+   "ofcl_lines": 1264,
+   "issue_times_with_12_and_24": 51
+  },
+  "AL182023": {
+   "ofcl_lines": 112,
+   "issue_times_with_12_and_24": 13
+  },
+  "AL192017": {
+   "ofcl_lines": 106,
+   "issue_times_with_12_and_24": 14
+  },
+  "AL192020": {
+   "ofcl_lines": 349,
+   "issue_times_with_12_and_24": 23
+  },
+  "AL192023": {
+   "ofcl_lines": 154,
+   "issue_times_with_12_and_24": 21
+  },
+  "AL202019": {
+   "ofcl_lines": 260,
+   "issue_times_with_12_and_24": 23
+  },
+  "AL202020": {
+   "ofcl_lines": 969,
+   "issue_times_with_12_and_24": 44
+  },
+  "AL202021": {
+   "ofcl_lines": 228,
+   "issue_times_with_12_and_24": 18
+  },
+  "AL202023": {
+   "ofcl_lines": 872,
+   "issue_times_with_12_and_24": 39
+  },
+  "AL212020": {
+   "ofcl_lines": 108,
+   "issue_times_with_12_and_24": 15
+  },
+  "AL212021": {
+   "ofcl_lines": 340,
+   "issue_times_with_12_and_24": 30
+  },
+  "AL222020": {
+   "ofcl_lines": 345,
+   "issue_times_with_12_and_24": 29
+  },
+  "AL232020": {
+   "ofcl_lines": 73,
+   "issue_times_with_12_and_24": 10
+  },
+  "AL252020": {
+   "ofcl_lines": 182,
+   "issue_times_with_12_and_24": 15
+  },
+  "AL262020": {
+   "ofcl_lines": 469,
+   "issue_times_with_12_and_24": 28
+  },
+  "AL272020": {
+   "ofcl_lines": 536,
+   "issue_times_with_12_and_24": 28
+  },
+  "AL282020": {
+   "ofcl_lines": 299,
+   "issue_times_with_12_and_24": 20
+  },
+  "AL292020": {
+   "ofcl_lines": 805,
+   "issue_times_with_12_and_24": 51
+  },
+  "AL302020": {
+   "ofcl_lines": 301,
+   "issue_times_with_12_and_24": 23
+  },
+  "AL312020": {
+   "ofcl_lines": 286,
+   "issue_times_with_12_and_24": 17
+  },
+  "EP012017": {
+   "ofcl_lines": 86,
+   "issue_times_with_12_and_24": 8
+  },
+  "EP012019": {
+   "ofcl_lines": 136,
+   "issue_times_with_12_and_24": 14
+  },
+  "EP012021": {
+   "ofcl_lines": 67,
+   "issue_times_with_12_and_24": 10
+  },
+  "EP012022": {
+   "ofcl_lines": 190,
+   "issue_times_with_12_and_24": 12
+  },
+  "EP012023": {
+   "ofcl_lines": 354,
+   "issue_times_with_12_and_24": 21
+  },
+  "EP022017": {
+   "ofcl_lines": 45,
+   "issue_times_with_12_and_24": 6
+  },
+  "EP022018": {
+   "ofcl_lines": 385,
+   "issue_times_with_12_and_24": 24
+  },
+  "EP022019": {
+   "ofcl_lines": 486,
+   "issue_times_with_12_and_24": 25
+  },
+  "EP022020": {
+   "ofcl_lines": 25,
+   "issue_times_with_12_and_24": 4
+  },
+  "EP022021": {
+   "ofcl_lines": 207,
+   "issue_times_with_12_and_24": 19
+  },
+  "EP022022": {
+   "ofcl_lines": 419,
+   "issue_times_with_12_and_24": 26
+  },
+  "EP022023": {
+   "ofcl_lines": 170,
+   "issue_times_with_12_and_24": 10
+  },
+  "EP032017": {
+   "ofcl_lines": 37,
+   "issue_times_with_12_and_24": 6
+  },
+  "EP032018": {
+   "ofcl_lines": 357,
+   "issue_times_with_12_and_24": 23
+  },
+  "EP032019": {
+   "ofcl_lines": 67,
+   "issue_times_with_12_and_24": 9
+  },
+  "EP032020": {
+   "ofcl_lines": 117,
+   "issue_times_with_12_and_24": 15
+  },
+  "EP032021": {
+   "ofcl_lines": 146,
+   "issue_times_with_12_and_24": 16
+  },
+  "EP032022": {
+   "ofcl_lines": 712,
+   "issue_times_with_12_and_24": 49
+  },
+  "EP032023": {
+   "ofcl_lines": 549,
+   "issue_times_with_12_and_24": 33
+  },
+  "EP042017": {
+   "ofcl_lines": 192,
+   "issue_times_with_12_and_24": 15
+  },
+  "EP042018": {
+   "ofcl_lines": 89,
+   "issue_times_with_12_and_24": 12
+  },
+  "EP042021": {
+   "ofcl_lines": 54,
+   "issue_times_with_12_and_24": 6
+  },
+  "EP042022": {
+   "ofcl_lines": 615,
+   "issue_times_with_12_and_24": 30
+  },
+  "EP052017": {
+   "ofcl_lines": 292,
+   "issue_times_with_12_and_24": 21
+  },
+  "EP052018": {
+   "ofcl_lines": 76,
+   "issue_times_with_12_and_24": 11
+  },
+  "EP052019": {
+   "ofcl_lines": 103,
+   "issue_times_with_12_and_24": 14
+  },
+  "EP052020": {
+   "ofcl_lines": 436,
+   "issue_times_with_12_and_24": 26
+  },
+  "EP052021": {
+   "ofcl_lines": 352,
+   "issue_times_with_12_and_24": 22
+  },
+  "EP052022": {
+   "ofcl_lines": 505,
+   "issue_times_with_12_and_24": 28
+  },
+  "EP052023": {
+   "ofcl_lines": 1231,
+   "issue_times_with_12_and_24": 45
+  },
+  "EP062017": {
+   "ofcl_lines": 698,
+   "issue_times_with_12_and_24": 44
+  },
+  "EP062018": {
+   "ofcl_lines": 169,
+   "issue_times_with_12_and_24": 18
+  },
+  "EP062019": {
+   "ofcl_lines": 568,
+   "issue_times_with_12_and_24": 35
+  },
+  "EP062021": {
+   "ofcl_lines": 584,
+   "issue_times_with_12_and_24": 28
+  },
+  "EP062022": {
+   "ofcl_lines": 478,
+   "issue_times_with_12_and_24": 26
+  },
+  "EP062023": {
+   "ofcl_lines": 97,
+   "issue_times_with_12_and_24": 10
+  },
+  "EP072017": {
+   "ofcl_lines": 398,
+   "issue_times_with_12_and_24": 38
+  },
+  "EP072018": {
+   "ofcl_lines": 412,
+   "issue_times_with_12_and_24": 24
+  },
+  "EP072019": {
+   "ofcl_lines": 564,
+   "issue_times_with_12_and_24": 35
+  },
+  "EP072020": {
+   "ofcl_lines": 36,
+   "issue_times_with_12_and_24": 6
+  },
+  "EP072021": {
+   "ofcl_lines": 162,
+   "issue_times_with_12_and_24": 14
+  },
+  "EP072022": {
+   "ofcl_lines": 540,
+   "issue_times_with_12_and_24": 31
+  },
+  "EP072023": {
+   "ofcl_lines": 375,
+   "issue_times_with_12_and_24": 20
+  },
+  "EP082018": {
+   "ofcl_lines": 92,
+   "issue_times_with_12_and_24": 13
+  },
+  "EP082019": {
+   "ofcl_lines": 37,
+   "issue_times_with_12_and_24": 7
+  },
+  "EP082020": {
+   "ofcl_lines": 712,
+   "issue_times_with_12_and_24": 34
+  },
+  "EP082021": {
+   "ofcl_lines": 411,
+   "issue_times_with_12_and_24": 28
+  },
+  "EP082022": {
+   "ofcl_lines": 284,
+   "issue_times_with_12_and_24": 30
+  },
+  "EP082023": {
+   "ofcl_lines": 159,
+   "issue_times_with_12_and_24": 16
+  },
+  "EP092017": {
+   "ofcl_lines": 591,
+   "issue_times_with_12_and_24": 39
+  },
+  "EP092019": {
+   "ofcl_lines": 38,
+   "issue_times_with_12_and_24": 7
+  },
+  "EP092020": {
+   "ofcl_lines": 270,
+   "issue_times_with_12_and_24": 17
+  },
+  "EP092021": {
+   "ofcl_lines": 153,
+   "issue_times_with_12_and_24": 16
+  },
+  "EP092022": {
+   "ofcl_lines": 238,
+   "issue_times_with_12_and_24": 19
+  },
+  "EP092023": {
+   "ofcl_lines": 323,
+   "issue_times_with_12_and_24": 18
+  },
+  "EP102017": {
+   "ofcl_lines": 514,
+   "issue_times_with_12_and_24": 42
+  },
+  "EP102019": {
+   "ofcl_lines": 196,
+   "issue_times_with_12_and_24": 18
+  },
+  "EP102021": {
+   "ofcl_lines": 52,
+   "issue_times_with_12_and_24": 9
+  },
+  "EP102022": {
+   "ofcl_lines": 100,
+   "issue_times_with_12_and_24": 13
+  },
+  "EP102023": {
+   "ofcl_lines": 132,
+   "issue_times_with_12_and_24": 12
+  },
+  "EP112018": {
+   "ofcl_lines": 94,
+   "issue_times_with_12_and_24": 10
+  },
+  "EP112019": {
+   "ofcl_lines": 565,
+   "issue_times_with_12_and_24": 27
+  },
+  "EP112020": {
+   "ofcl_lines": 49,
+   "issue_times_with_12_and_24": 7
+  },
+  "EP112021": {
+   "ofcl_lines": 284,
+   "issue_times_with_12_and_24": 21
+  },
+  "EP112022": {
+   "ofcl_lines": 116,
+   "issue_times_with_12_and_24": 11
+  },
+  "EP122017": {
+   "ofcl_lines": 65,
+   "issue_times_with_12_and_24": 9
+  },
+  "EP122018": {
+   "ofcl_lines": 337,
+   "issue_times_with_12_and_24": 20
+  },
+  "EP122019": {
+   "ofcl_lines": 89,
+   "issue_times_with_12_and_24": 8
+  },
+  "EP122020": {
+   "ofcl_lines": 433,
+   "issue_times_with_12_and_24": 23
+  },
+  "EP122021": {
+   "ofcl_lines": 934,
+   "issue_times_with_12_and_24": 42
+  },
+  "EP122022": {
+   "ofcl_lines": 475,
+   "issue_times_with_12_and_24": 23
+  },
+  "EP132017": {
+   "ofcl_lines": 345,
+   "issue_times_with_12_and_24": 22
+  },
+  "EP132018": {
+   "ofcl_lines": 241,
+   "issue_times_with_12_and_24": 19
+  },
+  "EP132019": {
+   "ofcl_lines": 920,
+   "issue_times_with_12_and_24": 51
+  },
+  "EP132020": {
+   "ofcl_lines": 83,
+   "issue_times_with_12_and_24": 10
+  },
+  "EP132021": {
+   "ofcl_lines": 60,
+   "issue_times_with_12_and_24": 7
+  },
+  "EP132022": {
+   "ofcl_lines": 52,
+   "issue_times_with_12_and_24": 7
+  },
+  "EP132023": {
+   "ofcl_lines": 99,
+   "issue_times_with_12_and_24": 13
+  },
+  "EP142017": {
+   "ofcl_lines": 178,
+   "issue_times_with_12_and_24": 19
+  },
+  "EP142019": {
+   "ofcl_lines": 330,
+   "issue_times_with_12_and_24": 25
+  },
+  "EP142020": {
+   "ofcl_lines": 163,
+   "issue_times_with_12_and_24": 19
+  },
+  "EP142021": {
+   "ofcl_lines": 332,
+   "issue_times_with_12_and_24": 18
+  },
+  "EP142022": {
+   "ofcl_lines": 154,
+   "issue_times_with_12_and_24": 13
+  },
+  "EP152017": {
+   "ofcl_lines": 302,
+   "issue_times_with_12_and_24": 32
+  },
+  "EP152019": {
+   "ofcl_lines": 326,
+   "issue_times_with_12_and_24": 19
+  },
+  "EP152020": {
+   "ofcl_lines": 42,
+   "issue_times_with_12_and_24": 6
+  },
+  "EP152021": {
+   "ofcl_lines": 224,
+   "issue_times_with_12_and_24": 15
+  },
+  "EP152022": {
+   "ofcl_lines": 142,
+   "issue_times_with_12_and_24": 17
+  },
+  "EP152023": {
+   "ofcl_lines": 575,
+   "issue_times_with_12_and_24": 31
+  },
+  "EP162017": {
+   "ofcl_lines": 50,
+   "issue_times_with_12_and_24": 5
+  },
+  "EP162018": {
+   "ofcl_lines": 970,
+   "issue_times_with_12_and_24": 46
+  },
+  "EP162019": {
+   "ofcl_lines": 98,
+   "issue_times_with_12_and_24": 12
+  },
+  "EP162020": {
+   "ofcl_lines": 171,
+   "issue_times_with_12_and_24": 17
+  },
+  "EP162021": {
+   "ofcl_lines": 196,
+   "issue_times_with_12_and_24": 13
+  },
+  "EP162022": {
+   "ofcl_lines": 352,
+   "issue_times_with_12_and_24": 19
+  },
+  "EP162023": {
+   "ofcl_lines": 51,
+   "issue_times_with_12_and_24": 6
+  },
+  "EP172017": {
+   "ofcl_lines": 264,
+   "issue_times_with_12_and_24": 23
+  },
+  "EP172018": {
+   "ofcl_lines": 984,
+   "issue_times_with_12_and_24": 53
+  },
+  "EP172020": {
+   "ofcl_lines": 273,
+   "issue_times_with_12_and_24": 21
+  },
+  "EP172021": {
+   "ofcl_lines": 204,
+   "issue_times_with_12_and_24": 13
+  },
+  "EP172022": {
+   "ofcl_lines": 63,
+   "issue_times_with_12_and_24": 9
+  },
+  "EP172023": {
+   "ofcl_lines": 416,
+   "issue_times_with_12_and_24": 22
+  },
+  "EP182017": {
+   "ofcl_lines": 54,
+   "issue_times_with_12_and_24": 7
+  },
+  "EP182018": {
+   "ofcl_lines": 154,
+   "issue_times_with_12_and_24": 16
+  },
+  "EP182019": {
+   "ofcl_lines": 91,
+   "issue_times_with_12_and_24": 9
+  },
+  "EP182020": {
+   "ofcl_lines": 603,
+   "issue_times_with_12_and_24": 32
+  },
+  "EP182021": {
+   "ofcl_lines": 248,
+   "issue_times_with_12_and_24": 25
+  },
+  "EP182022": {
+   "ofcl_lines": 12,
+   "issue_times_with_12_and_24": 0
+  },
+  "EP192017": {
+   "ofcl_lines": 28,
+   "issue_times_with_12_and_24": 3
+  },
+  "EP192019": {
+   "ofcl_lines": 14,
+   "issue_times_with_12_and_24": 2
+  },
+  "EP192020": {
+   "ofcl_lines": 163,
+   "issue_times_with_12_and_24": 14
+  },
+  "EP192021": {
+   "ofcl_lines": 49,
+   "issue_times_with_12_and_24": 7
+  },
+  "EP192022": {
+   "ofcl_lines": 228,
+   "issue_times_with_12_and_24": 15
+  },
+  "EP192023": {
+   "ofcl_lines": 436,
+   "issue_times_with_12_and_24": 34
+  },
+  "EP202017": {
+   "ofcl_lines": 28,
+   "issue_times_with_12_and_24": 4
+  },
+  "EP202018": {
+   "ofcl_lines": 479,
+   "issue_times_with_12_and_24": 28
+  },
+  "EP202019": {
+   "ofcl_lines": 83,
+   "issue_times_with_12_and_24": 11
+  },
+  "EP202020": {
+   "ofcl_lines": 81,
+   "issue_times_with_12_and_24": 10
+  },
+  "EP202023": {
+   "ofcl_lines": 92,
+   "issue_times_with_12_and_24": 13
+  },
+  "EP212018": {
+   "ofcl_lines": 1064,
+   "issue_times_with_12_and_24": 52
+  },
+  "EP212020": {
+   "ofcl_lines": 55,
+   "issue_times_with_12_and_24": 9
+  },
+  "EP222018": {
+   "ofcl_lines": 111,
+   "issue_times_with_12_and_24": 10
+  },
+  "EP232018": {
+   "ofcl_lines": 121,
+   "issue_times_with_12_and_24": 15
+  },
+  "EP242018": {
+   "ofcl_lines": 258,
+   "issue_times_with_12_and_24": 15
+  },
+  "EP252018": {
+   "ofcl_lines": 133,
+   "issue_times_with_12_and_24": 14
+  }
+ }
+}

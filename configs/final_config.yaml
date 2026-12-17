@@ -1,0 +1,106 @@
+# Frozen configuration for the paper's final run, chosen on the 2023 validation storms only
+# (docs/results/frozen_config.md explains each choice). Frozen 2026-11-12. The 2024-2025 test split has not been read;
+# it is evaluated once, with exactly these settings, and nothing is re-tuned on it.
+
+data:
+  splits: configs/analog_splits.json          # train 2017-2022, val 2023, test 2024-2025
+  train_split: train
+  selection_split: val                        # early stopping and every choice below
+  test_split: test                            # final run only
+  storm_windows: from configs/paths.yaml      # 224x224 band-13 BT, 3 h steps
+  history_frames: 2                           # window t-6 h .. t+24 h at 3 h steps
+  filters: [land at t and t+24 h, TS/HU status at the start frame (the anchor t)]   # decided 2026-11-12
+  sensitivity_row: t+24 h tropical filter (evaluation and retrieval database), no retraining (tc_analogs.v3_status_check)
+  excluded_frames: [hurricane-intensity excluded_crops.txt (read-only), configs/analog_excluded_crops.txt]
+  eval_windows: t and t+24 h both best-track fixes (eval-eligible)
+  ri_threshold_kt: 30                         # RI = dI24 >= 30 kt
+
+label:
+  kind: 2d                                    # (z(I_t), lambda * z(dI24)); ablation: 1-D worse by 1.25 kt [0.68, 1.76]
+  lambda: 1.0                                 # ablation: 0.5 and 2 not different on dI24 beyond noise
+  standardization: train-split mean and std
+
+input:
+  frames: [t-6h, t-3h, t]                     # ablation: single frame t not different on dI24; nowcast worse
+  bt_clip_k: [180, 320]
+  scale: 0-1, then ImageNet mean/std per channel
+  augmentation: one random rotation per window (same angle for all frames)
+
+model:
+  backbone: resnet34_imagenet                 # fine-tuned
+  head: [linear 512-256, relu, linear 256-256, l2_normalize]
+
+loss:
+  kind: pdal_scale_invariant                  # paper eqs. 3-4; ablation: plain/absolute equal, triplet worse
+
+training:
+  optimizer: adamw
+  lr: 1.0e-4                                  # grid {1e-4, 3e-4, 1e-3}
+  weight_decay: 0.01                          # AdamW default
+  batch_size: 128
+  max_windows_per_storm_per_batch: 4
+  min_batch: 8
+  schedule: {warmup_epochs: 1, cosine_to_zero_at_epoch: 40}
+  max_epochs: 40
+  early_stopping: {patience: 8, metric: val kNN (k=10) dI24 MAE on all filtered val windows}
+  precision: bf16 autocast
+  seeds: [0, 1, 2]                            # report mean +- std
+
+checkpoints:  # pinned: the threshold and retrieval settings below were fitted to exactly these weights; the test run
+              # embeds test windows with them (no retraining). Paths under <exports>/pdal_v2b/ (gitignored).
+  pdal:
+    - {path: pdal_lr1e-4_s0/best.pt, sha256: 1be3d439208052be03f5228cb812aef7bdf2d068b4f3a42d2283a00b5d6342b1}
+    - {path: pdal_lr1e-4_s1/best.pt, sha256: 563ec5b96314007ec9434e79a883615c226ef2842e88e1c6ba5039f9ac763dfc}
+    - {path: pdal_lr1e-4_s2/best.pt, sha256: 4c742eaa640d6c1a88a19fa1689534b8a684702c56c4eef24e986bf76b209e32}
+  mse_baseline:
+    - {path: mse_lr3e-4_s0/best.pt, sha256: 7d00c8b071d5a993b88c166e32dab0c394a3629e0716dd52faf094dc1b4a172f}
+    - {path: mse_lr3e-4_s1/best.pt, sha256: b524ac9f8787c4dd1e0a0961dfe875c20f3030b374714952e9997265d3650718}
+    - {path: mse_lr3e-4_s2/best.pt, sha256: 5d918f80ed6887a3960c9470fa51cc20f53df0eb7606a7c12a61f5691b1fe3a0}
+  arm_e:  # added 2026-11-15 (docs/results/test_plan.md): the intensity-estimation recipe (tc_analogs.v2b.train_e),
+          # first-strict-minimum best.pt; its stored val_pred (result.npz) gave every reported arm E validation number
+    - {path: E_s0/best.pt, sha256: d6a0aa79741d3e01c895aae296e077d3df04f024be8e2293858c3a9d576f8779}
+    - {path: E_s1/best.pt, sha256: 7f985303710ab4c9503716d7addd0af1d97e9a8a3d8dd3b8cb622ba93c9a09a7}
+    - {path: E_s2/best.pt, sha256: a64a9dcfcbf6d818d9f8555dc4ce41a63b86b10ffb4ea2463e837641ec7a87d7}
+
+retrieval:
+  database: train-split windows only (as validated; the main row)
+  operational_row: {label: "operational (train + 2023 database)", database: train + all 1431 filtered 2023 val windows,
+                    code: tc_analogs.final_db (kind train+val), same checkpoints / k / weighting / threshold, not validated}
+  k: 50
+  weighting: inverse_distance                 # 1 / (d + 1e-6); softmax tau=0.1 within 0.05 kt
+  one_neighbour_per_storm: true
+  products: [dI24 (weighted mean), I_t (weighted mean), P(RI) (weighted share dI24 >= 30 kt), top-3 analogs]
+  ri_alert_threshold: 0.115                   # F1-best on validation, seeds pooled; fixed for test
+
+evaluation:
+  metrics: [dI24 MAE/RMSE/bias, MAE skill vs persistence, MAE on RI cases, forecast SD, nowcast MAE,
+            RI Brier/BSS (train RI rate 0.091), ROC-AUC, average precision, hit rate / FAR / POFD at the alert threshold]
+  confidence_intervals: {method: storm bootstrap, resamples: 1000, seed: 0, level: 0.95, paired_differences: true}
+  per_basin: [AL, EP]
+
+baselines:
+  persistence: dI24 = 0
+  trend_12h: 2 x (I_t - I_{t-12 h}) from HURDAT2
+  mse_regression: same backbone/input, head (z I_t, z dI24, RI logit), lr 3e-4, same schedule and early stopping
+  frozen_imagenet_knn: raw ResNet-34 pooled features, IDW, k = 20
+  nhc_ofcl: ATCF a-deck OFCL, dI24 = VMAX(tau 24) - VMAX(tau 0), matched by storm and synoptic time
+            # test a-decks: scripts/fetch_test_adecks.py (dry run lists URLs; --download --final-test-run at test time)
+
+ships_baselines:  # added 2026-11-15 (docs/results/test_plan.md): env v1's SHIPS-IR GBT and SHIPS-IR + analogs
+                  # (PDAL-rr, env v1's primary combined arm), reported only (no pass rule). The env v1 GBTs were not
+                  # saved, so final_run refits them, deterministically, on exactly env v1's training rows (train split
+                  # 2017-2022, complete predictors, 2,535 rows), with the hyperparameters env v1's grouped 5-fold CV
+                  # on train chose (<exports>/env_v1/results.json "params"); no grid search at test time.
+  model: sklearn HistGradientBoostingRegressor (dI24) and HistGradientBoostingClassifier (dI24 >= 30 kt)
+  inputs: [shear, sst, ohc (COHC), rh_mid, mpi, pot, best-track I_t, "I_t - I(t-12 h)", 16 SHIPS IR00 items 2-17]
+  analog_inputs: [analog dI24, analog P(RI), analog I_t, mean image distance of the top k]  # PDAL-rr, k 50, w 0.25
+  eval_windows: eval-eligible windows with complete environment, SHIPS IR and 12 h history (no imputation)
+  shipsir: {seed: 0, reg: {learning_rate: 0.03, max_iter: 400, max_leaf_nodes: 15},
+            clf: {learning_rate: 0.03, max_iter: 150, max_leaf_nodes: 31}}
+  shipsir_pdalrr:  # one fit per pinned PDAL seed (analog products from checkpoints.pdal[i]); random_state = seed
+    - {seed: 0, reg: {learning_rate: 0.03, max_iter: 400, max_leaf_nodes: 15},
+       clf: {learning_rate: 0.03, max_iter: 150, max_leaf_nodes: 15}}
+    - {seed: 1, reg: {learning_rate: 0.03, max_iter: 150, max_leaf_nodes: 15},
+       clf: {learning_rate: 0.03, max_iter: 150, max_leaf_nodes: 15}}
+    - {seed: 2, reg: {learning_rate: 0.03, max_iter: 400, max_leaf_nodes: 15},
+       clf: {learning_rate: 0.03, max_iter: 150, max_leaf_nodes: 15}}

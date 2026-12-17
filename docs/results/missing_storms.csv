@@ -1,0 +1,28 @@
+atcf_id,name,year,file,peak_hu_kt,step,reason
+CP012018,WALAKA,2018,nepac,140,storm list,CP basin ID (only AL and EP IDs are listed)
+EP102018,HECTOR,2018,nepac,135,coverage probe,"VZA > 70 deg for most fixes (noaa-goes16, median VZA 70.2 deg, 49% of fixes <= 70 deg)"
+EP142018,LANE,2018,nepac,140,coverage probe,"VZA > 70 deg for most fixes (noaa-goes16, median VZA 80.0 deg, 31% of fixes <= 70 deg)"
+EP152018,MIRIAM,2018,nepac,85,coverage probe,"VZA > 70 deg for most fixes (noaa-goes16, median VZA 73.3 deg, 40% of fixes <= 70 deg)"
+EP012019,ALVIN,2019,train,65,"windows (in split, none kept)",GOES-17 DQF exclusions remove every window that would pass the filters (5 frames excluded; 10 filtered windows without them)
+EP022019,BARBARA,2019,train,135,"windows (in split, none kept)",GOES-17 DQF exclusions remove every window that would pass the filters (8 frames excluded; 44 filtered windows without them)
+EP062019,ERICK,2019,train,115,"windows (in split, none kept)",GOES-17 DQF exclusions remove every window that would pass the filters (24 frames excluded; 58 filtered windows without them)
+EP072019,FLOSSIE,2019,train,70,"windows (in split, none kept)",GOES-17 DQF exclusions remove every window that would pass the filters (20 frames excluded; 54 filtered windows without them)
+EP142021,NORA,2021,train,75,"windows (in split, none kept)",GOES-17 DQF exclusions remove every window that would pass the filters (13 frames excluded; 26 filtered windows without them)
+EP172021,RICK,2021,train,90,"windows (in split, none kept)",GOES-17 DQF exclusions remove every window that would pass the filters (4 frames excluded; 14 filtered windows without them)
+EP192022,ROSLYN,2022,train,115,"windows (in split, none kept)",GOES-17 DQF exclusions remove every window that would pass the filters (2 frames excluded; 16 filtered windows without them)
+EP112023,JOVA,2023,nepac,,storm list,excluded by design (held out for separate work); records not read
+EP182023,OTIS,2023,nepac,,storm list,excluded by design (held out for separate work); records not read
+CP012024,HONE,2024,nepac,75,storm list,CP basin ID (only AL and EP IDs are listed)
+AL042025,DEXTER,2025,atlantic,,storm list,spent 2025 test storm (SPENT_2025); records not read
+AL052025,ERIN,2025,atlantic,,storm list,spent 2025 test storm (SPENT_2025); records not read
+AL072025,GABRIELLE,2025,atlantic,,storm list,spent 2025 test storm (SPENT_2025); records not read
+AL082025,HUMBERTO,2025,atlantic,,storm list,spent 2025 test storm (SPENT_2025); records not read
+AL092025,IMELDA,2025,atlantic,,storm list,spent 2025 test storm (SPENT_2025); records not read
+AL132025,MELISSA,2025,atlantic,,storm list,spent 2025 test storm (SPENT_2025); records not read
+CP012025,IONA,2025,nepac,115,storm list,CP basin ID (only AL and EP IDs are listed)
+EP052025,ERICK,2025,nepac,,storm list,excluded by design (held out for separate work); records not read
+EP062025,FLOSSIE,2025,nepac,,storm list,excluded by design (held out for separate work); records not read
+EP112025,KIKO,2025,nepac,,storm list,excluded by design (held out for separate work); records not read
+EP152025,OCTAVE,2025,nepac,,storm list,excluded by design (held out for separate work); records not read
+EP162025,PRISCILLA,2025,nepac,,storm list,excluded by design (held out for separate work); records not read
+EP172025,RAYMOND,2025,nepac,,storm list,excluded by design (held out for separate work); records not read

@@ -1,0 +1,12 @@
+.venv/
+data/
+checkpoints/
+logs/
+exports/
+*.npy
+*.npz
+*.pt
+__pycache__/
+*.egg-info/
+.pytest_cache/
+report/build/

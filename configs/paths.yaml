@@ -1,0 +1,36 @@
+# Where tc-analogs reads and writes data. Relative paths are relative to the tc-analogs repo root.
+# The defaults assume a hurricane-intensity checkout next to this repo (../hurricane-intensity); edit them, or point
+# TC_ANALOGS_PATHS at your own copy of this file, if your data lives elsewhere.
+# The data stays in hurricane-intensity; nothing here is copied. Every script reads its paths from this file
+# (src/tc_analogs/paths.py).
+
+# hurricane-intensity checkout (installed editable into .venv; provides the crop pipeline, TCDataset and storm lists)
+hurricane_intensity_root: ../hurricane-intensity
+
+# per-storm <ID>.npy / <ID>.csv window storage (scripts/build_storm_windows.py output)
+storm_windows: ../hurricane-intensity/data/storm_windows
+
+# per-frame crops and manifests: <processed>/<ID>/manifest.csv, <processed>/<ID>/crops/*.npz
+processed: ../hurricane-intensity/data/processed
+
+# hurricane-intensity's NaN-frame list. Read only: it is pinned by that repo's frozen v2 recipe.
+# Analog-specific exclusions are in configs/analog_excluded_crops.txt (this repo); both lists are applied.
+excluded_crops_frozen: ../hurricane-intensity/excluded_crops.txt
+
+# arm D: the frozen ResNet-18 ensemble (read only) and the SHA-256 list its members must match
+ensemble_members:
+  - ../hurricane-intensity/models/storms/expanded/seed0.pt
+  - ../hurricane-intensity/models/storms/expanded/seed1.pt
+  - ../hurricane-intensity/models/storms/expanded/seed2.pt
+  - ../hurricane-intensity/models/storms/expanded/seed3.pt
+  - ../hurricane-intensity/models/storms/expanded/seed4.pt
+  - ../hurricane-intensity/models/storms/expanded/seed5.pt
+  - ../hurricane-intensity/models/storms/expanded/seed6.pt
+  - ../hurricane-intensity/models/storms/expanded/seed7.pt
+  - ../hurricane-intensity/models/storms/expanded/seed8.pt
+  - ../hurricane-intensity/models/storms/expanded/seed9.pt
+ensemble_sha256: ../hurricane-intensity/results/ensemble/members_sha256.txt
+
+# outputs of this repo (gitignored): experiment runs, logs, previews, crop-download log, raw scan scratch
+exports: data/exports
+scratch: data/raw
