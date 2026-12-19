@@ -91,7 +91,9 @@ def story():
             "network with that network's own regression head, under rules written before each evaluation. On a "
             "single, pre-committed run on the unseen 2024–2025 seasons (530 windows, 43 storms), retrieval reduced "
             "ΔI24 mean absolute error from 14.97 to 13.47 kt (−1.50 kt, 95% storm-bootstrap CI [−2.29, −0.78]), "
-            "repeating a leave-one-season-out result on 2017–2023 (−1.74 kt [−2.21, −1.29], 7 of 7 seasons). A "
+            "repeating a leave-one-season-out result on 2017–2023 (−1.74 kt [−2.21, −1.29], 7 of 7 seasons). The "
+            "test result is driven by the East Pacific (−2.09 kt [−3.15, −1.16]); in the Atlantic the CI crosses zero "
+            "(−0.58 kt [−1.58, +0.34]; by-basin numbers are descriptive, not pre-registered). A "
             "secondary nowcast comparison failed on the test years. The image-based arms have higher error than a SHIPS-IR "
             "statistical baseline, analog products do not improve it, and retrieval shrinks rapid-intensification "
             "forecasts toward the mean.", ABS)]
@@ -202,14 +204,15 @@ def story():
               ["NHC OFCL (reference)", "523", "8.34 [7.23, 9.41]", "17.0"],
               ["MSE head (direct)", "523", "15.08 [13.35, 17.07]", "23.2"],
           ], [2.0, 0.8, 1.7, 1.4]),
-          P("By basin (descriptive), the primary difference is −2.09 kt [−3.15, −1.16] in the East Pacific (322 "
-            "windows) and −0.58 kt [−1.58, +0.34] in the Atlantic (208 windows).")]
+          P("<b>The primary test result is driven by the East Pacific:</b> the difference is −2.09 kt [−3.15, −1.16] there "
+            "(322 windows) and −0.58 kt [−1.58, +0.34] in the Atlantic (208 windows), where the CI crosses zero. These "
+            "by-basin numbers are descriptive, not pre-registered.")]
 
     s += [H("Negative results"),
-          P("<b>PDAL ≈ MSE features.</b> The PDAL loss gave no resolved retrieval advantage over the regression "
-            "network's own features on 2023 (PDAL − MSE features, ΔI24 MAE −0.21 kt [−0.55, +0.14]). On the test "
-            "years PDAL + kNN was ahead (PDAL − MSE features −0.39 kt [−0.69, −0.09]), but that comparison was not "
-            "pre-committed and is descriptive only."),
+          P("<b>PDAL vs MSE features: no resolved difference on validation, a small PDAL advantage on test.</b> For "
+            "retrieval, the PDAL − MSE features difference in ΔI24 MAE was −0.21 kt [−0.55, +0.14] on 2023 validation "
+            "and −0.39 kt [−0.69, −0.09] on the test years; the test number is descriptive, not a pre-registered "
+            "comparison. The two were not compared directly in LOSO."),
           P("<b>Analogs add no skill beyond SHIPS-IR.</b> Adding analog products to the SHIPS-IR trees changed ΔI24 MAE "
             "by −0.10 kt [−0.41, +0.20] in LOSO (rule failed) and from 11.72 to 11.87 kt on the test years. On the test "
             "set SHIPS-IR alone has lower ΔI24 MAE than PDAL + kNN (11.72 vs 13.29 kt on the same 512 windows) and "
@@ -230,7 +233,7 @@ def story():
             "reporting six-fold results without 2023, is what separated the robust result (Table 3, comparison 1) "
             "from the tuning-season ones."),
           P("<b>Scope.</b> One training seed per LOSO fold (seed noise of about ±1 kt per fold on the regression "
-            "head); 43 test storms, with the primary result carried mostly by the East Pacific; imagery only in the "
+            "head); 43 test storms, with the primary result driven by the East Pacific; imagery only in the "
             "image arms; ΔI24 is the only lead tested out of season.")]
 
     s += [H("Conclusion"),

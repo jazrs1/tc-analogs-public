@@ -34,6 +34,10 @@ So: retrieving neighbours from a regression network's own features beats that ne
 intensity change on 2023, in every out-of-season fold, and on the unseen 2024–2025 test years. The nowcast result
 did not hold on the test years.
 
+**The primary test result is driven by the East Pacific:** −2.09 kt [−3.15, −1.16] there, against −0.58 kt
+[−1.58, +0.34] in the Atlantic, where the CI crosses zero. These by-basin numbers are descriptive, not pre-registered
+([`test_results_by_basin.md`](docs/results/test_results_by_basin.md)).
+
 **Baselines on the test set (descriptive).** ΔI24 MAE on the 512 windows with complete SHIPS predictors: SHIPS-IR GBT
 11.72 kt, SHIPS-IR + analogs 11.87, PDAL + kNN 13.29, persistence 15.97. NHC's official forecast (OFCL, an upper
 reference, 523 windows): 8.34 kt.
@@ -43,9 +47,9 @@ reference, 523 windows): 8.34 kt.
 - **Analogs add no skill beyond SHIPS-IR.** Adding analog products to a SHIPS-IR gradient-boosted model did not help
   out of season (−0.10 kt [−0.41, +0.20], LOSO) or on the test years (11.87 vs 11.72 kt). On the test years
   SHIPS-IR has lower ΔI24 MAE than every image-only arm (point estimates; no paired CI was computed).
-- **The PDAL loss shows no consistent advantage over plain regression features for retrieval.** On 2023 the
-  difference was unresolved (PDAL − MSE features −0.21 kt [−0.55, +0.14]). On the test years PDAL + kNN was ahead
-  (−0.39 kt [−0.69, −0.09]), but this was not a pre-committed comparison and is descriptive only.
+- **PDAL vs MSE features for retrieval: no resolved difference on validation, a small PDAL advantage on test.** On
+  2023 validation PDAL − MSE features was −0.21 kt [−0.55, +0.14]; on the test years it was −0.39 kt [−0.69, −0.09],
+  which is descriptive, not a pre-registered comparison. The two were not compared directly in leave-one-season-out.
 - **Probabilistic analogs** do not beat quantile SHIPS-IR on CRPS (LOSO +0.147 [−0.068, +0.366]), and the analog
   80% interval is not shown to be better calibrated (comparison 3 above).
 - **Longer history and longer leads:** adding 24 h-history analogs to SHIPS-IR does not help (−0.24 kt [−0.87, +0.47]); adding
@@ -61,9 +65,8 @@ reference, 523 windows): 8.34 kt.
 - **2023 tuning inflation.** 2023 was the validation season for every design choice. Early gains from adding analogs
   to SHIPS-IR were 2023-only and vanished under leave-one-season-out; this was caught by
   pre-registering LOSO and test rules before running them. Results reported on 2023 alone are descriptive.
-- **Basin balance.** On the test set the primary result is carried mostly by the East Pacific (−2.09 kt
-  [−3.15, −1.16]); the Atlantic alone has a CI crossing zero (−0.58 [−1.58, +0.34]; descriptive,
-  [`test_results_by_basin.md`](docs/results/test_results_by_basin.md)).
+- **Basin balance.** The primary test result is driven by the East Pacific and is not resolved for the Atlantic alone
+  (numbers under the headline results).
 - One training seed per LOSO fold; small test set (43 storms); satellite imagery only, no environment in the image
   arms.
 
