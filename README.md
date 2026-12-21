@@ -68,9 +68,10 @@ developmental predictors and the best-track current intensity. It is not the ope
   pre-registering LOSO and test rules before running them. Results reported on 2023 alone are descriptive.
 - **Basin balance.** The primary test result is driven by the East Pacific and is not resolved for the Atlantic alone
   (numbers under the headline results).
-- **Six of the 43 test storms were not new to the author.** Beryl, Debby, Helene, Kirk, Milton and Rafael (2024) were
-  used to train or develop the earlier single-frame model whose recipe arm E reuses. No network here was trained on them,
-  but arm E's recipe was settled with them in view, which can only favor arm E.
+- **Eleven of the 43 test storms were not new to the author.** Beryl, Debby, Helene, Kirk, Milton and Rafael (2024)
+  were used to train or develop the earlier single-frame model whose recipe arm E reuses, and Ernesto, Francine, Isaac,
+  Leslie and Oscar (2024) were training storms in a later experiment with it. No network here was trained on any of
+  them, but arm E's recipe was settled with the first six in view, which can only favor arm E.
 - One training seed per LOSO fold; small test set (43 storms); satellite imagery only, no environment in the image
   arms.
 
