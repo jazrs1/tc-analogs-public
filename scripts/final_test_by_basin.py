@@ -60,6 +60,7 @@ def main():
     scratch = OUT
     (OUT / "rerun").mkdir(exist_ok=True)
     final_run.PATHS = types.SimpleNamespace(exports=ExportsView())
+    final_run.TEST_RECORD = None  # reproduces the recorded run (checked below) into its own folder
     final_run.arm_table = arm_table_spy
     final_extras.decisions = decisions_spy
     final_run.main(["--split", "test", "--final-test-run"])  # writes OUT/rerun/{results.json, tables.md}

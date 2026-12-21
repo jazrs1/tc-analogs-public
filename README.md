@@ -40,7 +40,8 @@ did not hold on the test years.
 
 **Baselines on the test set (descriptive).** ΔI24 MAE on the 512 windows with complete SHIPS predictors: SHIPS-IR GBT
 11.72 kt, SHIPS-IR + analogs 11.87, PDAL + kNN 13.29, persistence 15.97. NHC's official forecast (OFCL, an upper
-reference, 523 windows): 8.34 kt.
+reference, 523 windows): 8.34 kt. "SHIPS-IR" here means gradient-boosted trees trained for this study on SHIPS
+developmental predictors and the best-track current intensity. It is not the operational SHIPS forecast.
 
 ## Negative results
 
@@ -67,6 +68,9 @@ reference, 523 windows): 8.34 kt.
   pre-registering LOSO and test rules before running them. Results reported on 2023 alone are descriptive.
 - **Basin balance.** The primary test result is driven by the East Pacific and is not resolved for the Atlantic alone
   (numbers under the headline results).
+- **Six of the 43 test storms were not new to the author.** Beryl, Debby, Helene, Kirk, Milton and Rafael (2024) were
+  used to train or develop the earlier single-frame model whose recipe arm E reuses. No network here was trained on them,
+  but arm E's recipe was settled with them in view, which can only favor arm E.
 - One training seed per LOSO fold; small test set (43 storms); satellite imagery only, no environment in the image
   arms.
 
@@ -85,7 +89,8 @@ in [`configs/analog_splits.json`](configs/analog_splits.json). Storms excluded b
 
 ## Setup
 
-Python 3.13 and an NVIDIA GPU (CUDA 12.8). Developed and run on Windows; Linux is untested. The GOES crop pipeline, HURDAT2 parser and base dataset
+Python 3.13 and an NVIDIA GPU (CUDA 12.8). Developed and run on Windows. The tests also
+pass on Linux without a GPU (torch 2.11.0 from PyPI); training there is untested, and the queue scripts need Windows. The GOES crop pipeline, HURDAT2 parser and base dataset
 come from the public [hurricane-intensity](https://github.com/jazrs1/hurricane-intensity) repository, cloned next to
 this one at the commit used for the study:
 
@@ -131,7 +136,7 @@ Each study has a queue script (one job at a time, BelowNormal priority, resumabl
 | Final run | `python -m tc_analogs.final_run` (validation rehearsal); `--preflight`; `--split test --final-test-run` (once) | `test_plan.md`, `test_results.md` |
 
 The pinned checkpoints and their SHA-256 hashes are listed in [`configs/final_config.yaml`](configs/final_config.yaml)
-and `test_plan.md`. The test run refuses to run a second time once its results exist.
+and `test_plan.md`. The test run refuses to run again: its results are committed.
 
 ### Tests
 
@@ -139,7 +144,7 @@ and `test_plan.md`. The test run refuses to run a second time once its results e
 .venv/Scripts/python -m pytest -q
 ```
 
-The tests use synthetic data only (86 tests).
+The tests use synthetic data only (87 tests).
 
 ## Notes on the documents
 

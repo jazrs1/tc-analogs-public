@@ -61,6 +61,9 @@ CONFIG = CONFIGS / "final_config.yaml"
 CKPT_ROOT = PATHS.exports / "pdal_v2b"
 MSEKNN_DIR = PATHS.exports / "pdal_v3" / "mse_knn"  # train features of the pinned MSE checkpoints (v3_mse_knn)
 TOL_KT, TOL_PROB = 0.05, 0.002  # rehearsal acceptance: |reproduced - reported|
+# The committed record of the one test run. <exports> is gitignored, so on its own its results.json would let a fresh
+# clone, or a different TC_ANALOGS_PATHS, open the test split a second time.
+TEST_RECORD = REPO_ROOT / "docs" / "results" / "test_results.md"
 METRICS = ("dI_mae", "dI_skill", "dI_mae_ri", "now_mae", "brier", "bss", "auc")
 
 
@@ -82,6 +85,8 @@ def check_mode(split, final_test_run):
 
 def preflight(split, cfg, out):
     """Checkpoint hashes, the output directory and (test) the a-deck cache, before any metric is computed."""
+    if split == "test" and TEST_RECORD is not None and TEST_RECORD.exists():
+        raise SystemExit(f"the test split has been spent: its one run is recorded in {TEST_RECORD}")
     bad = []
     for kind in ("pdal", "mse_baseline", "arm_e"):
         for c in cfg["checkpoints"][kind]:

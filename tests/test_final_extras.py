@@ -211,6 +211,7 @@ def test_preflight_refuses_second_test_run(tmp_path, monkeypatch):
     for i in range(3):
         (feats / f"features_s{i}.npz").write_bytes(b"x")
     monkeypatch.setattr(final_run, "MSEKNN_DIR", feats)
+    monkeypatch.setattr(final_run, "TEST_RECORD", None)  # the committed record has its own test
     out = tmp_path / "final_test"
     out.mkdir()
     (out / "results.json").write_text("{}")
