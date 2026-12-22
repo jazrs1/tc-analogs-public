@@ -89,7 +89,7 @@ def story():
             "the change directly from the same network? Using GOES band-13 imagery of 304 Atlantic and East Pacific "
             "storms (2017–2025), I compared k-nearest-neighbour retrieval on the penultimate features of a regression "
             "network with that network's own regression head, under rules written before each evaluation. On a "
-            "single, pre-committed run on the unseen 2024–2025 seasons (530 windows, 43 storms), retrieval reduced "
+            "single, pre-committed run on the held-out 2024–2025 seasons (530 windows, 43 storms), retrieval reduced "
             "ΔI24 mean absolute error from 14.97 to 13.47 kt (−1.50 kt, 95% storm-bootstrap CI [−2.29, −0.78]), "
             "repeating a leave-one-season-out result on 2017–2023 (−1.74 kt [−2.21, −1.29], 7 of 7 seasons). The "
             "test result is driven by the East Pacific (−2.09 kt [−3.15, −1.16]); in the Atlantic the CI crosses zero "
@@ -234,12 +234,15 @@ def story():
             "from the tuning-season ones."),
           P("<b>Scope.</b> One training seed per LOSO fold (seed noise of about ±1 kt per fold on the regression "
             "head); 43 test storms, with the primary result driven by the East Pacific; imagery only in the "
-            "image arms; ΔI24 is the only lead tested out of season.")]
+            "image arms; ΔI24 is the only lead tested out of season."),
+          P("<b>Test storms known beforehand.</b> No network here was trained on a test storm, but eleven of the 43 had "
+            "appeared in earlier work: six in developing the recipe arm E reuses, which can only favor arm E, and five in "
+            "a later experiment with it. The README names them.")]
 
     s += [H("Conclusion"),
           P("For a network trained on GOES IR imagery, retrieving its nearest training cases in feature space gave "
             "lower 24 h intensity-change error than its own regression head, on 2023, in every LOSO season and on "
-            "the unseen 2024–2025 test years (−1.50 kt [−2.29, −0.78]). The result is about the read-out, not about "
+            "the held-out 2024–2025 test years (−1.50 kt [−2.29, −0.78]). The result is about the read-out, not about "
             "beating operational guidance: the image-only arms have higher error than SHIPS-IR and OFCL, "
             "analogs did not improve SHIPS-IR, and retrieval under-forecasts rapid intensification.")]
 
